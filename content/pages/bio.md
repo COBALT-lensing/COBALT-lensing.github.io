@@ -21,7 +21,7 @@ Template: members
 * Prof Simon Vaughan
 * Prof Tom Maccarone
 * [Dr Nora Eisner]({filename}Nora.md)
-* Dr Adam McMaster
+* [Dr Adam McMaster]({filename}Adam_M.md)
 * Dr Andrés Gurpide
 * Dr Noel Castro-Segura
 * Dr Madeleine-Mai Ward
