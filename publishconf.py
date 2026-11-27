@@ -8,6 +8,6 @@ globals().update({
     if key.isupper()
 })
 
-SITEURL = "https://cobalt-lensing.github.io"
+SITEURL = "https://www.black-hole-hunters.org"
 FEED_ALL_ATOM = "feed.xml"
 DELETE_OUTPUT_DIRECTORY = True
