@@ -9,12 +9,12 @@ Template: members
 
 ## Consortium Members
 
-* [Dr Hugh Dickinson]({filename}Hugh.md)
+* Dr Hugh Dickinson
 * [Dr Adam Ingram]({filename}Adam.md)
-* [Dr Greg Wiktorowicz]({filename}Greg.md)
+* Dr Greg Wiktorowicz
 * [Dr Daniela Huppenkothen]({filename}Daniela.md)
 * [Prof Marika Taylor]({filename}Marika.md)
-* [Prof Simon Hodgkin]({filename}Simon.md)
+* Prof Simon Hodgkin
 * [Prof Poshak Gandhi]({filename}Poshak.md)
 * Prof Chris Belczynski
 * Prof Eric Bellm
@@ -24,6 +24,6 @@ Template: members
 * Dr Adam McMaster
 * Dr Andrés Gurpide
 * Dr Noel Castro-Segura
-* [Miss Madeleine-Mai Ward]({filename}Maddie.md)
+* Dr Madeleine-Mai Ward
 * [Mr Charlie Woodward]({filename}Charlie.md)
 * Miss Amy Knight
