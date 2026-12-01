@@ -17,7 +17,7 @@ PLUGINS = ["cache_bust"]
 OUTPUT_PATH = "output"
 ARTICLE_PATHS = ["articles"]
 PAGE_PATHS = ["pages"]
-STATIC_PATHS = ["assets", "legacy"]
+STATIC_PATHS = ["assets", "legacy", "Members"]
 EXTRA_PATH_METADATA = {
     f"legacy/{path.name}": {"path": path.name}
     for path in Path("content/legacy").glob("*.md")
@@ -41,7 +41,6 @@ MENUITEMS = [
     ("Science", "/science/"),
     ("Citizen Science", "/CitizenScience/"),
     ("News", "/news/"),
-    ("Members", "/Members/"),
 ]
 FEED_ALL_ATOM = None
 FEED_ATOM = None
